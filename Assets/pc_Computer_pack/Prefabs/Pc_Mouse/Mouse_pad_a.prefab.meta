@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: e374d02c5cb886d46869109aa25f6910
+labels:
+- Mouse
+- Mousepad
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Mouse/Mouse_pad_a.prefab
+  uploadId: 669731

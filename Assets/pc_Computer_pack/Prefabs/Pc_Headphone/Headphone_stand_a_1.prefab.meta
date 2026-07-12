@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 6f4fdb06f69ec8240b8cfa5fa8c3af27
+labels:
+- Gaming
+- Headphone
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Headphone/Headphone_stand_a_1.prefab
+  uploadId: 669731

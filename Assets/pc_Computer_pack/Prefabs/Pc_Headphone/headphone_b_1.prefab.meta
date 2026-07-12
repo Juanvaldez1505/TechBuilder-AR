@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: c6965122b7036634f9feb5cf4b3148ec
+labels:
+- Gaming
+- Headphone
+- Rgb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Headphone/headphone_b_1.prefab
+  uploadId: 669731

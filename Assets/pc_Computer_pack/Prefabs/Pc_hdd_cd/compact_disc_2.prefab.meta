@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 95aa4690f590c7d4cac48875d7d22cc3
+labels:
+- Cd
+- Pc
+- Storage
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_hdd_cd/compact_disc_2.prefab
+  uploadId: 669731

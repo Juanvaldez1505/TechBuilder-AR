@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 7309a95fa7c66394ab9f7ee05b3eae80
+labels:
+- Computer
+- Pc
+- Vga
+- Videocard
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Vga/vga_pcie_a.prefab
+  uploadId: 669731

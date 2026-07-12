@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: e57d149462f68044b9f8a1a7ddf110a3
+labels:
+- Computer
+- Motherboard
+- Pc
+- Rgb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Motherboard/motherboard_pcie_d.prefab
+  uploadId: 669731

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: f21d6b8e884c4894b805f2c3a77255fa
+labels:
+- Cooler
+- Cpu
+- Fan
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Cpu_Cooler/cpu_cooler_b_1.prefab
+  uploadId: 669731

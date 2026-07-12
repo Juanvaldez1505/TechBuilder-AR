@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 1309780d7aa1f3645b6f163ea7ec2a94
+labels:
+- Keyboard
+- Rgb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Keyboard/keyboard_e_2.prefab
+  uploadId: 669731

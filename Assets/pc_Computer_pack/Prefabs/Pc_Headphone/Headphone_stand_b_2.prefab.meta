@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: fab89681b9bc8b741bfc20fa5c3ef12d
+labels:
+- Gaming
+- Headphone
+- Rgb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Headphone/Headphone_stand_b_2.prefab
+  uploadId: 669731

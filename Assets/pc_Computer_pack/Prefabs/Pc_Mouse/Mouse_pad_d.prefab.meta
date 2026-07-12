@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: bf7cb59a9e091aa41a1d604032518351
+labels:
+- Gaming
+- Mouse
+- Mousepad
+- Rgb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Mouse/Mouse_pad_d.prefab
+  uploadId: 669731

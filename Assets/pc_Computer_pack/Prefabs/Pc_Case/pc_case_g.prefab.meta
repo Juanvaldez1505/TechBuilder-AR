@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 10a074a1cdf1c5c4097722d67df487d3
+labels:
+- Case
+- Computer
+- Pc
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Case/pc_case_g.prefab
+  uploadId: 669731

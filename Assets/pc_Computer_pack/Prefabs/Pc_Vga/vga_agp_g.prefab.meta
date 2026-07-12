@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: e0da6dbe8900d3340adc0dc3567f6a51
+labels:
+- Computer
+- Pc
+- Vga
+- Videocard
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Vga/vga_agp_g.prefab
+  uploadId: 669731

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 1cc3e1291c9e81c42b9ab1b364bdc09a
+labels:
+- Cd
+- Pc
+- Storage
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_hdd_cd/dvd_rom.prefab
+  uploadId: 669731

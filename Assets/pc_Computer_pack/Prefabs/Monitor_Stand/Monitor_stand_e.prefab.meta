@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 9982a162b4481b941a1929b542fb5821
+labels:
+- Monitor
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Monitor_Stand/Monitor_stand_e.prefab
+  uploadId: 669731

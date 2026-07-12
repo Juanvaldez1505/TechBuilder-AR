@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: e601bb9122ab54543b84c44562949121
+labels:
+- Gaming
+- Mouse
+- Rgb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Mouse/Mouse_d_2.prefab
+  uploadId: 669731

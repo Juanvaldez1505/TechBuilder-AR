@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: dea3d5a1067df464492b41dab02ff190
+labels:
+- Controller
+- Game
+- Gamepad
+- Gaming
+- Pc
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_accessories/gamepad_a.prefab
+  uploadId: 669731

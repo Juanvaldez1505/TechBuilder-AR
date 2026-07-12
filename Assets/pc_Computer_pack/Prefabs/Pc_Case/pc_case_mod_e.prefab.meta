@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: cdaaf238bcb6fd948afcb14f23b034d8
+labels:
+- Case
+- Computer
+- Pc
+- Rgb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Case/pc_case_mod_e.prefab
+  uploadId: 669731

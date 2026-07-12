@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: f02dfcf7a93926642ad74d925e7c87c8
+labels:
+- Computer
+- Pc
+- Ram
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Ram/ram_c_ddr4.prefab
+  uploadId: 669731

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 4d718a1fe6daa794ead66ac32cbfe6f9
+labels:
+- Hdd
+- Pc
+- Storage
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_hdd_cd/hdd.prefab
+  uploadId: 669731

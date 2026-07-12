@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 8f1bc9a20f0bcfd478f3aa309cf4816d
+labels:
+- Computer
+- Motherboard
+- Pc
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Motherboard/motherboard_agp_c.prefab
+  uploadId: 669731

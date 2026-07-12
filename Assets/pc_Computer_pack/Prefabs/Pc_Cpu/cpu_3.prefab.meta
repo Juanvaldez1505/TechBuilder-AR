@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 833cd8e65e6dfdc45ac85bc66c053a07
+labels:
+- Computer
+- Cpu
+- Pc
+- Processor
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Cpu/cpu_3.prefab
+  uploadId: 669731

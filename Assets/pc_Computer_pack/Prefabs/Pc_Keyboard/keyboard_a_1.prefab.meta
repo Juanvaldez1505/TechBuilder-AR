@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: d0cf26f5317fdc04aa52d9d068d93c09
+labels:
+- Keyboard
+- Retro
+- Vintage
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Keyboard/keyboard_a_1.prefab
+  uploadId: 669731

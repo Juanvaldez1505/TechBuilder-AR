@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: f4ff8fab63706684c8f1a0f21c518da0
+labels:
+- Case
+- Pc
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Case/pc_case_extra_psu_cover_3.prefab
+  uploadId: 669731

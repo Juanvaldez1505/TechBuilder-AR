@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 32276a180c903c7469079b7c04dafd46
+labels:
+- Monitor
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Monitor/Monitor_b.prefab
+  uploadId: 669731

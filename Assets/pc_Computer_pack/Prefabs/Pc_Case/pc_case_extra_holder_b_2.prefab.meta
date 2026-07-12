@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: d9fb7253b60669e42a6bdf1db2721ea0
+labels:
+- Case
+- Pc
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Case/pc_case_extra_holder_b_2.prefab
+  uploadId: 669731

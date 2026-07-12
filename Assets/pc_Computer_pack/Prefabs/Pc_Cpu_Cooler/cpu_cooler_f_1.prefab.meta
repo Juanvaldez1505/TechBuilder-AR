@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: 0c23834b42aa8af4a9b2d704337427fd
+labels:
+- Cooler
+- Cpu
+- Fan
+- Game
+- Gaming
+- Rgb
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 287175
+  packageName: Ultimate Pc Computer Pack
+  packageVersion: 1.0
+  assetPath: Assets/pc_Computer_pack/Prefabs/Pc_Cpu_Cooler/cpu_cooler_f_1.prefab
+  uploadId: 669731
